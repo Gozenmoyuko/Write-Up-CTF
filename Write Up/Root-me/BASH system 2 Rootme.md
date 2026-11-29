@@ -1,4 +1,4 @@
-**Contexte** 
+	**Contexte** 
 
 ![Pasted image 20250407121510.png](../img/Pasted%20image%2020250407121510.png)
 Ici, nous voyons lorsque qu'on se connecte au ctf (SSH) que nous sommes l'utilisateur **app-script-ch12@challenge02**
