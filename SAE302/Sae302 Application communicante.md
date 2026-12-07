@@ -234,3 +234,16 @@ ssh-keygen -t ed25519 -f ~/.ssh/id_supervision -N ""
 
 Ici -N permet de mettre automatiquement le mot de passe, j'aurais pu le mettre directement après la commande mais au moins comme ça vous pouvez comprendre ce que je fais en direct.
 
+
+Maintenant que nous avons fait cela, nous allons préparer les environnements de chaque serveur en leurs passant en premier un script qui va permettre de collecter les données du fichier /etc/fstab et de lancer la commande df.
+
+Pour ce script je vais l'appeler collecte.sh et celui-ci contiendra le code suivant : 
+
+```bash
+#!/bin/bash
+echo "FSTAB : "
+cat /etc/fstab
+echo "Commande DF : "
+df -P -k
+```
+
