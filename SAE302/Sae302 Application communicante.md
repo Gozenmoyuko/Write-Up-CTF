@@ -299,3 +299,5 @@ On peut voir que la connexion est bien établie, maintenant nous allons faire la
 ![](img/Pasted%20image%2020261207205748.png)
 
 On peut bel et bien voir que cela lance le script automatiquement et que celui-ci renvoie le résultat qu'on récupérera via subprocess dans python comme on à pu le voir dans les TP Flask et SQLAlchemy.
+
+
