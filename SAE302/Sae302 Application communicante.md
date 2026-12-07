@@ -301,3 +301,5 @@ On peut voir que la connexion est bien établie, maintenant nous allons faire la
 On peut bel et bien voir que cela lance le script automatiquement et que celui-ci renvoie le résultat qu'on récupérera via subprocess dans python comme on à pu le voir dans les TP Flask et SQLAlchemy.
 
 
+Maintenant nous allons devoir faire la partie avec python et récupérer tout via sql alchemy.
+
