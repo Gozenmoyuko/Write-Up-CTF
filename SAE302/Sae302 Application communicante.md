@@ -296,3 +296,6 @@ ssh -i .ssh/id_supervision sae302@192.168.122.10
 
 On peut voir que la connexion est bien établie, maintenant nous allons faire la même manipulation d'envoie de la clé sur les autres serveurs.
 
+![](img/Pasted%20image%2020261207205748.png)
+
+On peut bel et bien voir que cela lance le script automatiquement et que celui-ci renvoie le résultat qu'on récupérera via subprocess dans python comme on à pu le voir dans les TP Flask et SQLAlchemy.
