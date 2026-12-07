@@ -279,3 +279,12 @@ Pour avoir une version stable et une version modifier je vais copier notre .pub 
 ![](img/Pasted%20image%2020261207204643.png)
 
 Comme on peut le voir, ici je restreint les commande à /usr/local/bin/collecte.sh avec l'option de ne pas pouvoir forward les différentes informations comme le port mais aussi le X11 (graphique) et les agents ni pty qui permet potentiellement à un attaquant de faire spawn un shell sur nos serveur.
+
+Maintenant que la clé restreinte est faite, nous allons la copier sur nos serveur. 
+
+Pour ce faire, on va taper la commande pour les différent serveurs : 
+
+```bash
+scp authorized_key_restreinte sae302@192.168.122.10 #On change selon l'ip qu'on souhaite ici je fais pour serveur1
+```
+
