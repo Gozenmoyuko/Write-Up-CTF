@@ -276,3 +276,6 @@ Il faut savoir qu'en début de ligne de notre clé ssh il est possible de mettre
 
 Pour avoir une version stable et une version modifier je vais copier notre .pub et modifier la nouvelle version restreinte. 
 
+![](img/Pasted%20image%2020261207204643.png)
+
+Comme on peut le voir, ici je restreint les commande à /usr/local/bin/collecte.sh avec l'option de ne pas pouvoir forward les différentes informations comme le port mais aussi le X11 (graphique) et les agents ni pty qui permet potentiellement à un attaquant de faire spawn un shell sur nos serveur.
