@@ -264,3 +264,8 @@ Et aussi on fait en sorte que le script soit exécutable :
 chmod +x /usr/local/bin/collecte.sh
 ```
 
+Maintenant sur chacun de nos serveur on va créer le dossier .ssh pour pouvoir établir la connexion depuis l'extérieur et pouvoir enfin faire notre clé restreinte dans le authorized_key.
+
+```bash
+mkdir .ssh
+```
