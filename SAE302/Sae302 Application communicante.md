@@ -247,3 +247,7 @@ echo "Commande DF : "
 df -P -k
 ```
 
+Il faut savoir que ce fichier collecte.sh nous allons le mettre dans le fichier réserver au script de développement par un administrateur pour la restriction qui est : /usr/local/bin/collecte.sh 
+
+Maintenant je vais le faire pour chacun des serveurs.
+
