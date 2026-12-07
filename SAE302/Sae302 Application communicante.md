@@ -222,3 +222,5 @@ Cela permettra donc d'éviter la redirection de port + le pivoting vers nos autr
 Je vais continuer à utiliser nos utilisateur sae302 pour le pull et la connexion ssh vers nos serveur distant car nous leurs avons restreint l'accès à la commande sudo comme le demande l'ANSSI en terme de sécurité.
 
 
+Nous allons générer une clé ssh restreinte comme je l'avais déjà expliquer donc pour ce faire : 
+
