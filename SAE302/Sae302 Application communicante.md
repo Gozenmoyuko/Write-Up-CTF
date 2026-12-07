@@ -258,3 +258,9 @@ chmod 755 /usr/local/bin/collecte.sh
 ```
 
 
+Et aussi on fait en sorte que le script soit exécutable : 
+
+```bash
+chmod +x /usr/local/bin/collecte.sh
+```
+
