@@ -224,3 +224,13 @@ Je vais continuer à utiliser nos utilisateur sae302 pour le pull et la connexio
 
 Nous allons générer une clé ssh restreinte comme je l'avais déjà expliquer donc pour ce faire : 
 
+Selon les recommandations de l'ANSSI il faut utiliser une clé du type : ed25519, celle-ci nous allons la créer sans mot de passe. Car oui si on lui met un mot de passe ssh va attendre que quelqu'un tape le mot de passe et donc notre application Flask ne pourra pas se faire automatiquement.
+
+Voici la commande pour la génération de la clé sur le serveur centrale : 
+
+```bash
+ssh-keygen -t ed25519 -f ~/.ssh/id_supervision -N ""
+```
+
+Ici -N permet de mettre automatiquement le mot de passe, j'aurais pu le mettre directement après la commande mais au moins comme ça vous pouvez comprendre ce que je fais en direct.
+
