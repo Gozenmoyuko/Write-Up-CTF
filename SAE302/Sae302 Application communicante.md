@@ -269,3 +269,10 @@ Maintenant sur chacun de nos serveur on va créer le dossier .ssh pour pouvoir �
 ```bash
 mkdir .ssh
 ```
+
+Maintenant avant d'envoyer notre clé on va sur le serveur centrale et on va préparer la clé restreinte avec les commandes.
+
+Il faut savoir qu'en début de ligne de notre clé ssh il est possible de mettre command="nos commande" pour pouvoir restreindre à un type de commande.
+
+Pour avoir une version stable et une version modifier je vais copier notre .pub et modifier la nouvelle version restreinte. 
+
