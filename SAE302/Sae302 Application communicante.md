@@ -288,3 +288,10 @@ Pour ce faire, on va taper la commande pour les différent serveurs :
 scp authorized_key_restreinte sae302@192.168.122.10 #On change selon l'ip qu'on souhaite ici je fais pour serveur1
 ```
 
+Maintenat pour se connecter on va devoir utiliser l'option -i qui permet de spécifier une clé pour l'authentification en ssh. 
+
+```bash
+ssh -i .ssh/id_supervision sae302@192.168.122.10
+```
+
+On peut voir que la connexion est bien établie, maintenant nous allons faire la même manipulation d'envoie de la clé sur les autres serveurs.
