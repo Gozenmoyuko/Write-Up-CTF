@@ -251,3 +251,10 @@ Il faut savoir que ce fichier collecte.sh nous allons le mettre dans le fichier 
 
 Maintenant je vais le faire pour chacun des serveurs.
 
+On oublie pas de changer les droits dans le fichier en faisant : 
+
+```bash
+chmod 755 /usr/local/bin/collecte.sh
+```
+
+
