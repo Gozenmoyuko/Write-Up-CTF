@@ -303,3 +303,4 @@ On peut bel et bien voir que cela lance le script automatiquement et que celui-c
 
 Maintenant nous allons devoir faire la partie avec python et récupérer tout via sql alchemy.
 
+J'utiliserais subprocess pour la récupération de la sortie de la connexion ssh.
