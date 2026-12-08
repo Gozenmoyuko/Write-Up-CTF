@@ -304,3 +304,7 @@ On peut bel et bien voir que cela lance le script automatiquement et que celui-c
 Maintenant nous allons devoir faire la partie avec python et récupérer tout via sql alchemy.
 
 J'utiliserais subprocess pour la récupération de la sortie de la connexion ssh.
+
+J'ai commencer à faire le script dans site_gestion qui s'appel recup_info.py
+
+J'ai réussi via subprocess à récupérer la sortie maintenant il faut bien la traiter.
