@@ -471,3 +471,41 @@ Dès que vous pouvez vous connectez cela veut dire que vous pouvez enlever l'uti
 DROP USER 'root'@'localhost';
 ```
 
+Pour la SAE, je vais me baser sur le TP flask + sqlalchemy et prendre à peu près la même base.
+
+J'ai donc imaginé quelques choses du genre : 
+
+ ```
+ site_gestion/
+├── config.py
+├── run.py
+├── recup_info.py
+└── app/
+    ├── __init__.py
+    ├── decorators.py          
+    ├── models/
+    │   ├── __init__.py
+    │   └── supervision.py     
+    ├── auth/                  
+    │   ├── __init__.py
+    │   └── routes.py
+    ├── stats/                 
+    │   ├── __init__.py
+    │   └── routes.py
+    ├── serveurs/              
+    │   ├── __init__.py
+    │   └── routes.py
+    ├── montages/              
+    │   ├── __init__.py
+    │   └── routes.py
+    ├── users/                 
+    │   ├── __init__.py
+    │   └── routes.py
+    └── templates/
+        ├── base.html
+        ├── login.html
+        ├── stats.html
+        ├── serveurs.html
+        ├── montages.html
+        └── users.html
+ ```
