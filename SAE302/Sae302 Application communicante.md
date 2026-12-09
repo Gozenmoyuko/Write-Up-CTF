@@ -412,3 +412,6 @@ Pour ce faire nous allons faire :
 pip install flask flask-sqlalchemy mariadb
 ```
 
+
+Maintenant que cela est fait, nous allons initialisé notre base de donnée mariadb. 
+
