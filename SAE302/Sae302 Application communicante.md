@@ -467,3 +467,6 @@ mariadb -u dbadmin_sae302 -p
 Dès que vous pouvez vous connectez cela veut dire que vous pouvez enlever l'utilisateur root. 
 
 
+```sql
+DROP USER 'root'@'localhost';
+```
