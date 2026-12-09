@@ -457,3 +457,9 @@ EXIT;
 ```
 
 Il est important de mettre  WITH GRANT OPTION sinon notre utilisateur ne pourra pas mettre de droit. 
+
+Avant de supprimé l'utilisateur root nous allons essayer de nous connecter à notre nouvelle utilisateur : 
+
+```
+mariadb -u
+```
