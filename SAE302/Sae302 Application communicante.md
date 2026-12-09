@@ -308,3 +308,92 @@ J'utiliserais subprocess pour la récupération de la sortie de la connexion ssh
 J'ai commencer à faire le script dans site_gestion qui s'appel recup_info.py
 
 J'ai réussi via subprocess à récupérer la sortie maintenant il faut bien la traiter.
+
+
+Voici le script qui permet de récupérer les informations en ssh. Ce script n'est pas terminer puisqu'il devra être modifier lorsqu'on va configurer nos base de donnée et qu'on va faire en sorte de rajouter des hôtes dynamiquement pour la surveillance : 
+
+```python
+#!/bin/env python
+
+import subprocess
+
+class Recuperation : 
+    n = 0
+
+    def __init__(self,script_recup) : 
+        assert isinstance(script_recup , str) , "Erreur de type, il faut que la récupération se fasse bien"
+
+        self._recup = script_recup
+        Recuperation.n += 1
+        
+        
+    def exec_recup(self) : 
+        commande = self._recup.split(" ")
+        result = subprocess.run(commande,capture_output=True, text=True)
+
+        bon_result = result.stdout.strip()
+        bon_result = bon_result.split("Commande DF :",1)
+        fstab = bon_result[0]
+        df = bon_result[1]
+        
+        liste_fstab = []
+        for ligne in fstab.splitlines() : 
+             if ligne.startswith("#") or ligne.startswith("FSTAB") : 
+                 continue
+             else : 
+                 colonnes = ligne.split()
+                 liste_fstab.append({
+                 "peripherique" : colonnes[0],
+                 "point_montage" : colonnes[1],
+                 "type_fs" : colonnes[2],
+                 "options" : colonnes[3],
+                 "dump" : colonnes[4],
+                 "pass" : colonnes[5]
+                 })
+
+              
+        liste_df = []
+        for ligne in df.strip().splitlines()[1:] : 
+            colonnes = ligne.split()
+            if len(colonnes) >= 6 : 
+                liste_df.append({
+                    "sys_fichier" : colonnes[0],
+                    "bloc_totaux" : int(colonnes[1]),
+                    "bloc_utilises" : int(colonnes[2]),
+                    "bloc_libres" : int(colonnes[3]),
+                    "pct_utilise" : colonnes[4]
+                 })
+
+        return f"Sortie Fstab : {liste_fstab} \n \n Sortie DF : {liste_df}\n"
+        #print(fstab)
+
+#        bon_result = str(result)
+
+ #       bon_result = bon_result.strip()
+  #      bon_result.split("{")
+#        print(bon_result)
+
+def main() : 
+
+    #Faire depuis un paramètre flask la supervision d'application
+
+    user = "sae302"
+    hotes=[f"{user}@192.168.122.10",f"{user}@192.168.122.11",f"{user}@192.168.122.12"] #Veuillez entrer les users ssh et les ip des machines à monitoré leur(s) /etc/fstab
+
+
+    cle_ssh = f"/home/{user}/.ssh/id_supervision" # Rentrer le chemin vers la clé ssh
+
+    for hote in hotes : 
+        script_de_recup = f"ssh -i {cle_ssh} {hote}"
+        
+        recup = Recuperation(script_de_recup) 
+        
+        print(recup.exec_recup())
+
+if __name__ == "__main__" :
+    main()
+
+```
+
+J'ai rajouter un petit attribut de classe n qui permet de savoir combien de site on supervise à la création d'un objet de la classe Recuperation.
+
