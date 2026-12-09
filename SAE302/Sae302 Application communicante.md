@@ -423,3 +423,4 @@ sudo mariadb-secure-installation
 Puis pour le UnixSocket = N et le reste vous appuyez sur Y pour accepter.
 
 Ne perdez pas le mot de passe de l'utilisateur root.
+
