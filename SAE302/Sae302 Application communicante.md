@@ -477,37 +477,37 @@ J'ai donc imaginé quelques choses du genre :
 
  ```
  site_gestion/
-├── config.py
-├── run.py
-├── recup_info.py
-└── app/
-    ├── __init__.py
-    ├── droits.py          
-    ├── models/
-    │   ├── __init__.py
-    │   └── supervision.py     
-    ├── auth/                  
-    │   ├── __init__.py
-    │   └── routes.py
-    ├── stats/                 
-    │   ├── __init__.py
-    │   └── routes.py
-    ├── serveurs/              
-    │   ├── __init__.py
-    │   └── routes.py
-    ├── montages/              
-    │   ├── __init__.py
-    │   └── routes.py
-    ├── users/                 
-    │   ├── __init__.py
-    │   └── routes.py
-    └── templates/
-        ├── base.html
-        ├── login.html
-        ├── stats.html
-        ├── serveurs.html
-        ├── montages.html
-        └── users.html
+├-- config.py
+├-- run.py
+├-- recup_info.py
+└-- app/
+    ├-- __init__.py
+    ├-- droits.py          
+    ├-- models/
+    │   ├-- __init__.py
+    │   └-- supervision.py     
+    ├-- auth/                  
+    │   ├-- __init__.py
+    │   └-- routes.py
+    ├-- stats/                 
+    │   ├-- __init__.py
+    │   └-- routes.py
+    ├-- serveurs/              
+    │   ├-- __init__.py
+    │   └-- routes.py
+    ├-- montages/              
+    │   ├-- __init__.py
+    │   └-- routes.py
+    ├-- users/                 
+    │   ├-- __init__.py
+    │   └-- routes.py
+    └-- templates/
+        ├-- base.html
+        ├-- login.html
+        ├-- stats.html
+        ├-- serveurs.html
+        ├-- montages.html
+        └-- users.html
  ```
 
 
@@ -515,3 +515,9 @@ Explication :
 
 Le dossier app va être ici notre application web avec les différents services qu'on va mettre à dispositions par la suite j'ai penser à un fichier droits.py comme demander qui sera gérer par le système de bits à bits 1,3,7 pour savoir le droit de l'utilisateur.
 
+
+- auth va nous permettre de faire la connexion et déconnexion des comptes.
+- stats va nous permettre de consulté les disques
+- serveur va nous permettre de gérer les serveurs
+- montages va nous permettre de gérer les points de montages
+- users va nous permettre de gérer les utilisateurs 
