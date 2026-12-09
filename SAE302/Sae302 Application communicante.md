@@ -438,7 +438,7 @@ Notre but ici va d'être de créer la table, de restreindre les accès et enleve
 
 
 ```sql
-CREATE DATABASE supervision_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE supervision_db ;
 CREATE USER 'flask_sae302'@'localhost' IDENTIFIED BY 'mettre_un_mot_de_passe';
 GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, INDEX ON supervision_db.* TO 'flask_sae302'@'localhost';
 FLUSH PRIVILEGES;
