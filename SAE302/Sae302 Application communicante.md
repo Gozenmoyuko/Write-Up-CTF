@@ -470,3 +470,4 @@ Dès que vous pouvez vous connectez cela veut dire que vous pouvez enlever l'uti
 ```sql
 DROP USER 'root'@'localhost';
 ```
+
