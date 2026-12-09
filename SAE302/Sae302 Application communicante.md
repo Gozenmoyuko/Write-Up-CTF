@@ -424,3 +424,18 @@ Puis pour le UnixSocket = N et le reste vous appuyez sur Y pour accepter.
 
 Ne perdez pas le mot de passe de l'utilisateur root.
 
+Maintenant nous allons passer à la création de la base de donnée. 
+
+Pour cela on se connecte en tant que root sur le serveur mariadb : 
+
+```bash
+mariadb -u root -p
+```
+
+Le -p permet de mettre un prompt dans lequel il faut saisir le mot de passe. C'est important de le mettre, car on pourrait mettre le mot de passe directement dans la commande mais n'oubliez pas que les commandes saisie dans le shell peuvent être enregistrer dans le fichier .bash_history et donc voir le mot de passe en clair.
+
+Notre but ici va d'être de créer la table, de restreindre les accès et enlever l'utilisateur 'root'@'localhost' pour éviter que si quelqu'un réussi à s'introduire dans notre serveur central et réussi à faire de l'escalade de privilège celui-ci est un accès total à notre base de donnée mariadb.
+
+
+
+	
