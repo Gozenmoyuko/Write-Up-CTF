@@ -513,4 +513,5 @@ J'ai donc imaginé quelques choses du genre :
 
 Explication : 
 
-Le dossier app va être ici notre application web avec les différents services qu'on va mettre à dispositions par la suite j'ai penser à un fichier droits.py comme demander qui sera gérer par le système de bits à bits 1,3,7 
+Le dossier app va être ici notre application web avec les différents services qu'on va mettre à dispositions par la suite j'ai penser à un fichier droits.py comme demander qui sera gérer par le système de bits à bits 1,3,7 pour savoir le droit de l'utilisateur.
+
