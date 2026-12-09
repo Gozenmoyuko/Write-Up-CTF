@@ -397,3 +397,4 @@ if __name__ == "__main__" :
 
 J'ai rajouter un petit attribut de classe n qui permet de savoir combien de site on supervise à la création d'un objet de la classe Recuperation.
 
+Avant de passer à la conception du site, je vais créer et sécurisé la base de donnée pour l'utilisateur
