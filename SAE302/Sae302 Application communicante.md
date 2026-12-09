@@ -406,3 +406,9 @@ Pour cela si ce n'est pas déjà le cas on va installer les paquets pour l'insta
 
 Et pour plus tard nous aurons besoin de flask-sqlalchemy , flask et mariadb. 
 
+Pour ce faire nous allons faire : 
+
+```python
+pip install flask flask-sqlalchemy mariadb
+```
+
