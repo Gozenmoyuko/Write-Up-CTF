@@ -403,3 +403,6 @@ Pour cela si ce n'est pas déjà le cas on va installer les paquets pour l'insta
 
 `sudo apt update && sudo apt install -y mariadb-server libmariadb-dev`
 
+
+Et pour plus tard nous aurons besoin de flask-sqlalchemy , flask et mariadb. 
+
