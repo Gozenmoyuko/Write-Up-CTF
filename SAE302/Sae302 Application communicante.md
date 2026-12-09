@@ -415,3 +415,11 @@ pip install flask flask-sqlalchemy mariadb
 
 Maintenant que cela est fait, nous allons initialisé notre base de donnée mariadb. 
 
+Pour une installation sécurisé et rapide on peut taper la commande : 
+
+```bash
+sudo mariadb-secure-installation
+```
+Puis pour le UnixSocket = N et le reste vous appuyez sur Y pour accepter.
+
+Ne perdez pas le mot de passe de l'utilisateur root.
