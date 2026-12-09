@@ -445,3 +445,6 @@ FLUSH PRIVILEGES;
 EXIT;
 ```
 
+Maintenant nous allons créer notre utilisateur admin et supprimer l'utilisateur root.
+
+
