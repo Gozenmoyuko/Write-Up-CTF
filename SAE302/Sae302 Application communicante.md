@@ -482,7 +482,7 @@ J'ai donc imaginé quelques choses du genre :
 ├── recup_info.py
 └── app/
     ├── __init__.py
-    ├── decorators.py          
+    ├── droits.py          
     ├── models/
     │   ├── __init__.py
     │   └── supervision.py     
@@ -509,3 +509,8 @@ J'ai donc imaginé quelques choses du genre :
         ├── montages.html
         └── users.html
  ```
+
+
+Explication : 
+
+Le dossier app va être ici notre application web avec les différents services qu'on va mettre à dispositions 
