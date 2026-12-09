@@ -464,4 +464,6 @@ Avant de supprimé l'utilisateur root nous allons essayer de nous connecter à n
 mariadb -u dbadmin_sae302 -p
 ```
 
-Dès que vous pouvez vous connectez cela veut dire que vous pouvez enlever l'utilisateur root
+Dès que vous pouvez vous connectez cela veut dire que vous pouvez enlever l'utilisateur root. 
+
+
