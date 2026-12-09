@@ -437,3 +437,10 @@ Le -p permet de mettre un prompt dans lequel il faut saisir le mot de passe. C'e
 Notre but ici va d'être de créer la table, de restreindre les accès et enlever l'utilisateur 'root'@'localhost' pour éviter que si quelqu'un réussi à s'introduire dans notre serveur central et réussi à faire de l'escalade de privilège celui-ci est un accès total à notre base de donnée mariadb.
 
 
+```sql
+CREATE DATABASE supervision_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'flask_sae302'@'localhost' IDENTIFIED BY 'mettre_un_mot_de_passe';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, ALTER, INDEX ON supervision_db.* TO 'flask_sae302'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
+```
