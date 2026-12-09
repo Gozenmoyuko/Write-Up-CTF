@@ -399,3 +399,7 @@ J'ai rajouter un petit attribut de classe n qui permet de savoir combien de site
 
 Avant de passer à la conception du site, je vais créer et sécuriser la base de données pour l'utilisateur. 
 
+Pour cela si ce n'est pas déjà le cas on va installer les paquets pour l'installation  de mariadb : 
+
+`sudo apt update && sudo apt install -y mariadb-server libmariadb-dev`
+
