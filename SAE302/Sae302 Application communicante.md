@@ -461,5 +461,6 @@ Il est important de mettre  WITH GRANT OPTION sinon notre utilisateur ne pourra 
 Avant de supprimé l'utilisateur root nous allons essayer de nous connecter à notre nouvelle utilisateur : 
 
 ```
-mariadb -u
+mariadb -u dbadmin_sae302 -p
 ```
+
