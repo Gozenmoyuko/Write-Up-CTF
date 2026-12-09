@@ -448,3 +448,12 @@ EXIT;
 Maintenant nous allons créer notre utilisateur admin et supprimer l'utilisateur root.
 
 
+```sql
+CREATE USER 'dbadmin_sae302'@'localhost' IDENTIFIED BY 'mettre_un_mot_de_passe';
+GRANT ALL PRIVILEGES ON *.* TO 'dbadmin_sae302'@'localhost' WITH GRANT OPTION;
+FLUSH PRIVILEGES;
+EXIT;
+
+```
+
+Il est important de mettre  WITH GRANT OPTION sinon notre utilisateur ne pourra pas mettre de droit. 
