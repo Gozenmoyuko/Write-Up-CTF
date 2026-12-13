@@ -16,4 +16,10 @@ Ceci va nous générer une chaîne de caractère de 300 A. Par la suite on copie
 ssh alpine@ip_du_serv
 ```
 
-Et on arrive bien en tant qu'utilisateur alp
+Et on arrive bien en tant qu'utilisateur alpine.
+
+![](Write%20Up/img/Pasted%20image%2020261213214543.png)
+
+
+Essayons de listé les fichiers disponible sur cet utilisateur.
+
