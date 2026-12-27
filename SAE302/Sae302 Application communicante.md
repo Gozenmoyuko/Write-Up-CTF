@@ -529,7 +529,7 @@ Je vais tout d'abord passer à la conception du config.py.
 
 config.py va nous permettre de faire la connexion sur notre serveur de base de donnée via SQLALCHEMY. 
 
-Mais un problème se pose, c'est que lorsqu'on souhaite faire la conception d'un site et que l'ont fait une connexion via SQLALCHEMY nous avons souvent le mot de passe en claire dans le SQLALCHEMY_DATABASE_URI. Pour ce faire, je suis aller voir une solution donc pour la connexion à ma base je souhaite avoir une clé cryptographique symétrique pour pouvoir établir la connexion sur la base de donnée mariadb. 
+Mais un problème se pose, c'est que lorsqu'on souhaite faire la conception d'un site et que l'ont fait une connexion via SQLALCHEMY nous avons souvent le mot de passe en claire dans le SQLALCHEMY_DATABASE_URI. Pour ce faire, je suis aller voir une solution donc pour la connexion à ma base je souhaite avoir une clé cryptographique symétrique pour pouvoir établir la connexion sur la base de donnée mariadb.  Cette solution s'appel fernet et nous allons la voir ensemble.
 
 On va donc stocker générer notre clé cryptographique, l'écrire sur un fichier via python et dans notre config on lira et on déchiffre pour le mettre dans l'url.
 
@@ -542,14 +542,22 @@ Tout d'abord on installe le module cryptography :
 pip install cryptography
 ```
 
+Avant de générer on va créer un dossier pour la création de notre clé et pour pouvoir au mieu la restreindre d'accès. 
+
+```bash
+mkdir -p /etc/site_gestion
+```
+
 Par la suite, nous allons générer notre clé directement dans notre cmd en faisant la chose suivante : 
 
 ```python
 python3 -c "
 from cryptography.fernet import Fernet
 cle = Fernet.generate_key()
-open('/home/sae302/.cle_bdd.key', 'wb').write(cle)
+open('/etc/site_gestion/.cle_bdd.key', 'wb').write(cle)
 f = Fernet(cle)
 print('MDP_CHIFFRE =', f.encrypt(b'MDP_BDD')) #Mettre le mot de passe de connexion au compte flask_sae302
 "
 ```
+
+Maintenant, cela va nous montrer un mot de passe chiffrer que l'ont va mettre dans notre script qui commence par `gAAAAA` qui est le prefix de l'encryptage fernet
