@@ -525,4 +525,10 @@ Le dossier app va être ici notre application web avec les différents services 
 
 
 
-Je vais tout d'abord passer à la conception du 
+Je vais tout d'abord passer à la conception du config.py. 
+
+config.py va nous permettre de faire la connexion sur notre serveur de base de donnée via SQLALCHEMY. 
+
+Mais un problème se pose, c'est que lorsqu'on souhaite faire la conception d'un site et que l'ont fait une connexion via SQLALCHEMY nous avons souvent le mot de passe en claire dans le SQLALCHEMY_DATABASE_URI. Pour ce faire, je suis aller voir une solution donc pour la connexion à ma base je souhaite avoir une clé cryptographique symétrique pour pouvoir établir la connexion sur la base de donnée mariadb. 
+
+
