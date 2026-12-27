@@ -579,3 +579,9 @@ Maintenant passons à notre `app/__init__.py`
 Celui-ci va nous permettre de relier toute les fonctions de notre site web en enregistrant les blueprints de notre application. 
 
 Pour voir le code, aller dans app puis dans aller dans le `__init__.py` 
+
+Maintenant nous allons faire le code app/droits.py, celui-ci est très simple, sont but est de regarder les droits par rapport à l'accès d'une page, nous allons avoir une fonction qui se nommera verifier_acces, celui-ci prendra en paramètre une page et récupéra les informations de connexion de notre utilisateur.
+
+Par informations je précise rapidement, nous allons récupérer les droits de l'utilisateur actuel et nous allons vérifier s'il se situe dans une liste ou une valeur de droit.
+
+Par exemple, pour ceux qui voudront accéder a une page tel que "stats" alors il suffira que la personne est les droits ayant pour int [1, 3, 7] si c'est le cas alors il pourra accéder à la page. Puis pour gestion, celui-ci devra avoir un int de [3,7] et pour la page admin 7. Si c'est condition de droit ne sont pas réunis alors il ne pourra pas accéder à la page et donc au service dédier.
