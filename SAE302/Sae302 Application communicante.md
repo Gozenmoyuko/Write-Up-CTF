@@ -561,3 +561,6 @@ print('MDP_CHIFFRE =', f.encrypt(b'MDP_BDD')) #Mettre le mot de passe de connexi
 ```
 
 Maintenant, cela va nous montrer un mot de passe chiffrer que l'ont va mettre dans notre script qui commence par `gAAAAA` qui est le prefix de l'encryptage fernet
+
+Donc c'est partie pour faire le code de notre config.py
+
