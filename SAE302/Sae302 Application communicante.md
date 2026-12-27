@@ -578,3 +578,4 @@ Maintenant passons à notre `app/__init__.py`
 
 Celui-ci va nous permettre de relier toute les fonctions de notre site web en enregistrant les blueprints de notre application. 
 
+Pour voir le code, aller dans app puis dans aller dans le `__init__.py` 
