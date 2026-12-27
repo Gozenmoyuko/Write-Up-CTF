@@ -576,3 +576,5 @@ Pour voir à quoi ressemble le code, aller sur le repo et regarder le code de co
 
 Maintenant passons à notre `app/__init__.py`
 
+Celui-ci va nous permettre de relier toute les fonctions de notre site web en enregistrant les blueprints de notre application. 
+
