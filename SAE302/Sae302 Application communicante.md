@@ -597,3 +597,4 @@ Celui-ci va permettre d'associé à des class les différentes tables de notre b
 J'ai déjà développer avec des explications sur les lignes intéressantes, je vous invite à aller la voir.
 
 
+Puis pour le run.py il y a aussi les explications dédier dans le script lui même.
