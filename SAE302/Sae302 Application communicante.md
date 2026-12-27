@@ -588,3 +588,12 @@ Par exemple, pour ceux qui voudront accéder a une page tel que "stats" alors il
 
 Pour ce faire, je vais utiliser des noms que je vais mettre dans mon app/models/supervision.py que l'on fera juste après.
 
+Je vous invite à aller voir le code dédier.
+
+Maintenant on fait notre app/models/supervision.py
+
+Celui-ci va permettre d'associé à des class les différentes tables de notre base de donnée mariadb et de pouvoir créer des colonnes, les gérers, ajouter, supprimer, modifier etc...
+
+J'ai déjà développer avec des explications sur les lignes intéressantes, je vous invite à aller la voir.
+
+
