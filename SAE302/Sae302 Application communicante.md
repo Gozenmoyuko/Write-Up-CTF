@@ -524,3 +524,5 @@ Le dossier app va être ici notre application web avec les différents services 
 - templates va nous permettre de créer nos différentes pages de notre site web
 
 
+
+Je vais tout d'abord passer à la conception du 
