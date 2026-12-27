@@ -554,10 +554,18 @@ Par la suite, nous allons générer notre clé directement dans notre cmd en fai
 python3 -c "
 from cryptography.fernet import Fernet
 cle = Fernet.generate_key()
-open('/etc/site_gestion/.cle_bdd.key', 'wb').write(cle)
+open('/etc/site_gestion/bdd.key', 'wb').write(cle)
 f = Fernet(cle)
 print('MDP_CHIFFRE =', f.encrypt(b'MDP_BDD')) #Mettre le mot de passe de connexion au compte flask_sae302
 "
+```
+
+On restreint maintenant le clé pour que personne ne puisse y avoir accès car cela  donnerais à n'importe qu'elle attaquant la possibilité de récupérer la clé et donc d'accéder à la base de donnée.
+
+```bash
+chown -R sae302:sae302 /etc/site_gestion 
+chmod 700 /etc/site_gestion 
+chmod 600 /etc/site_gestion/bdd.key
 ```
 
 Maintenant, cela va nous montrer un mot de passe chiffrer que l'ont va mettre dans notre script qui commence par `gAAAAA` qui est le prefix de l'encryptage fernet
