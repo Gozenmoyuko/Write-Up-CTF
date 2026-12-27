@@ -576,4 +576,3 @@ Pour voir à quoi ressemble le code, aller sur le repo et regarder le code de co
 
 Maintenant passons à notre `app/__init__.py`
 
-`
