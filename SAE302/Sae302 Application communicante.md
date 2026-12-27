@@ -531,4 +531,4 @@ config.py va nous permettre de faire la connexion sur notre serveur de base de d
 
 Mais un problème se pose, c'est que lorsqu'on souhaite faire la conception d'un site et que l'ont fait une connexion via SQLALCHEMY nous avons souvent le mot de passe en claire dans le SQLALCHEMY_DATABASE_URI. Pour ce faire, je suis aller voir une solution donc pour la connexion à ma base je souhaite avoir une clé cryptographique symétrique pour pouvoir établir la connexion sur la base de donnée mariadb. 
 
-
+On va donc stocker notre clé cryptographique dans un fichier 
