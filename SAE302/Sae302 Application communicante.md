@@ -586,4 +586,5 @@ Par informations je précise rapidement, nous allons récupérer les droits de l
 
 Par exemple, pour ceux qui voudront accéder a une page tel que "stats" alors il suffira que la personne est les droits ayant pour int [1, 3, 7] si c'est le cas alors il pourra accéder à la page. Puis pour gestion, celui-ci devra avoir un int de [3,7] et pour la page admin 7. Si c'est condition de droit ne sont pas réunis alors il ne pourra pas accéder à la page et donc au service dédier.
 
-Pour ce faire, je vais utiliser des noms que je vais mettre dans mon app/models/supervision.py que l'on fera juste après
+Pour ce faire, je vais utiliser des noms que je vais mettre dans mon app/models/supervision.py que l'on fera juste après.
+
