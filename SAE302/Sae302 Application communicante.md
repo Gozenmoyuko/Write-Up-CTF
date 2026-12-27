@@ -572,3 +572,8 @@ Maintenant, cela va nous montrer un mot de passe chiffrer que l'ont va mettre da
 
 Donc c'est partie pour faire le code de notre config.py
 
+Pour voir à quoi ressemble le code, aller sur le repo et regarder le code de config.py. 
+
+Maintenant passons à notre `app/__init__.py`
+
+`
