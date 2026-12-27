@@ -598,3 +598,5 @@ J'ai déjà développer avec des explications sur les lignes intéressantes, je 
 
 
 Puis pour le run.py il y a aussi les explications dédier dans le script lui même.
+
+Maintenant, on va faire nos 5 blueprints.
