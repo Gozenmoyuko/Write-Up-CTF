@@ -628,5 +628,6 @@ Maintenant un problème se pose, c'est que si on souhaite que l'application soit
 
 Je vais donc rajouter deux variables dans le config.py pour qu'il puisse se faire et on va importer current_app de la librairie flask qui va nous permettre de récupérer les données que l'ont souhaite qui sont dans le config.py (voir les deux fichiers)
 
-Maintenant quen ous avons fait les modifications, nous pouvons simplement continuer à coder nos autre service, nous allons passer au `app/serveurs/routes.py` qui va ajouter un serveur ou d'en supprimé un, nous allons utiliser le module ipaddress qui va nous permettre de gérer facilement les adresse IPs. 
+Maintenant quen ous avons fait les modifications, nous pouvons simplement continuer à coder nos autre service, nous allons passer au `app/serveurs/routes.py` qui va ajouter un serveur ou d'en supprimé un, nous allons utiliser le module ipaddress qui va nous permettre de gérer facilement les adresse IPs. (voir le code source dédier)
 
+Après avoir fait le serveurs/routes.py nous pouvons maintenant nous attaquer au app/montages/routes.py, celui-ci va permettre d'ajouter des montages que nous souhaitons suivre, en supprimé et récupérer les informations dédier via mon script recup_info.py
