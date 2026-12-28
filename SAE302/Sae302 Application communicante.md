@@ -613,3 +613,4 @@ from app.[nom_du_dossier].routes import [nom_bp] #Ici le entre [] il faut change
 
 blueprints = [nom_bp] #Ici il faut garder les crochets comparer à avant.
 ```
+
