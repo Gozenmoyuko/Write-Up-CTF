@@ -626,4 +626,7 @@ Maintenant passons au routes.py de app/stats puisque lorsque nous nous connecter
 
 Maintenant un problème se pose, c'est que si on souhaite que l'application soit réutilisable pour un autre utilisateur, il faut que celui-ci puisse mettre le sa propre clé ssh mais aussi sont ssh_user par lequel il souhaite se connecter. 
 
-Je vais donc rajouter deux variables dans le config.py pour qu'il puisse se faire et on va importer current_app de la librairie flask qui va nous permettre de récupérer les données que l'ont souhaite qui sont dans le config.py
+Je vais donc rajouter deux variables dans le config.py pour qu'il puisse se faire et on va importer current_app de la librairie flask qui va nous permettre de récupérer les données que l'ont souhaite qui sont dans le config.py (voir les deux fichiers)
+
+Maintenant quen ous avons fait les modifications, nous pouvons simplement continuer à coder nos autre service, nous allons passer au `app/serveurs/routes.py` qui va ajouter un serveur ou d'en supprimé un, nous allons utiliser le module ipaddress qui va nous permettre de gérer facilement les adresse IPs. 
+
