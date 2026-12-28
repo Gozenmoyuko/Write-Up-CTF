@@ -623,3 +623,7 @@ Après avoir fait nos différents blueprints nous allons faire maintenant la par
 Pour le premier script que je vais faire c'est le app/auth/routes.py, celui-ci va permettre de faire nos fonction login et logout. (voir le code source pour mieux comprendre avec des commentaires)
 
 Maintenant passons au routes.py de app/stats puisque lorsque nous nous connecter cela nous renvoie vers la fonction de stats.index que je vais donc développer maintenant. 
+
+Maintenant un problème se pose, c'est que si on souhaite que l'application soit réutilisable pour un autre utilisateur, il faut que celui-ci puisse mettre le sa propre clé ssh mais aussi sont ssh_user par lequel il souhaite se connecter. 
+
+Je vais donc rajouter deux variables dans le config.py pour qu'il puisse se faire et on va importer current_app de la librairie flask qui va nous permettre de récupérer les données que l'ont souhaite qui sont dans le config.py
