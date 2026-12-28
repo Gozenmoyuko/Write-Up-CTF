@@ -600,3 +600,16 @@ J'ai déjà développer avec des explications sur les lignes intéressantes, je 
 Puis pour le run.py il y a aussi les explications dédier dans le script lui même.
 
 Maintenant, on va faire nos 5 blueprints.
+
+Pour chacun de nos blueprints (dossier endpoint qui va nous permettre de faire une action) nous allons avoir un `__init__.py` qui va nous servir à exporter notre blueprint en dehors du dossier et de le donner à `app/__init__.py`. Lorsque cela est fait, nous allons faire les fichiers routes.py, pour une facilité de compréhension, ils s'appellent routes.py car pour moi il y a une routes qui mène à chaque service de notre site. Sachant que notre site à plusieurs service, je sais donc que routes.py du dossier stats va être mon code de gestion des statistiques des points de montage, et ainsi de suite.
+
+
+Voici la structure de nos blueprints pour exporté. 
+
+`les fichier __init__.py des dossiers stats etc...`
+
+```python
+from app.[nom_du_dossier].routes import [nom_bp] #Ici le entre [] il faut changer par les noms
+
+blueprints = [nom_bp] #Ici il faut garder les crochets comparer à avant.
+```
