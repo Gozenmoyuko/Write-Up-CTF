@@ -622,4 +622,4 @@ Après avoir fait nos différents blueprints nous allons faire maintenant la par
 
 Pour le premier script que je vais faire c'est le app/auth/routes.py, celui-ci va permettre de faire nos fonction login et logout. (voir le code source pour mieux comprendre avec des commentaires)
 
-
+Maintenant passons au routes.py de app/stats puisque lorsque nous nous connecter cela nous renvoie vers la fonction de stats.index que je vais donc développer maintenant. 
