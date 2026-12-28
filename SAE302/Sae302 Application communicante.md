@@ -620,4 +620,5 @@ Puis qu'il ne gère aucune page web et aucun blueprint.
 
 Après avoir fait nos différents blueprints nous allons faire maintenant la partie sur les scripts. 
 
-Pour le premier script que je vais faire c'est le app/auth/routes.py, celui-ci va permettre de faire nos fonction login et logotu 
+Pour le premier script que je vais faire c'est le app/auth/routes.py, celui-ci va permettre de faire nos fonction login et logout. 
+
