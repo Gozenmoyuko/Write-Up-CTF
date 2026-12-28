@@ -633,3 +633,7 @@ Maintenant que nous avons fait les modifications, nous pouvons simplement contin
 Après avoir fait le serveurs/routes.py nous pouvons maintenant nous attaquer au app/montages/routes.py, celui-ci va permettre d'ajouter des montages que nous souhaitons suivre, en supprimé et récupérer les informations dédier via mon script recup_info.py
 
 Après avoir fini (voir code source dédier). 
+
+Il nous suffit maintenant de faire app/users/routes.py
+
+Celui-ci va nous permettre de faire la gestion des utilisateurs dans la base de donnée, supprimer un utilisateur rajouter tout en vérifiant les droits d'un utilisateur via verifier_acces.
