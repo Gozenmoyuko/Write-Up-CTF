@@ -614,3 +614,4 @@ from app.[nom_du_dossier].routes import [nom_bp] #Ici le entre [] il faut change
 blueprints = [nom_bp] #Ici il faut garder les crochets comparer à avant.
 ```
 
+Attention, il ne faut pas le faire sur le `__init__.py` du models, car celui-ci détient notre supervision et donc le init servira à stocker les tables sqlalchemy
