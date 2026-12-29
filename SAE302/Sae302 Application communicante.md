@@ -641,7 +641,7 @@ Celui-ci va nous permettre de faire la gestion des utilisateurs dans la base de 
 Demain on continuera le app/users/routes.py
 
 Maintenant, terminons avec le script de gestion des utilisateurs. 
-
+	
 Pour le script users je vais faire 3 fonctions, une qui se nommera index qui servira à ajouter un utilisateur et de vérifier s'il existe déjà via un try et un except. 
 
 Une fonction qui se nomme edit comme sont nom l'indique on modifie les données d'un utilisateur via notre class User qui se situe dans models/supervision.py et une fonction delete qui va permettre de supprimer un utilisateur.
