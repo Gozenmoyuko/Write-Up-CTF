@@ -639,3 +639,6 @@ Il nous suffit maintenant de faire app/users/routes.py
 Celui-ci va nous permettre de faire la gestion des utilisateurs dans la base de donnée, supprimer un utilisateur rajouter tout en vérifiant les droits d'un utilisateur via verifier_acces.
 
 Demain on continuera le app/users/routes.py
+
+Maintenant, terminons avec le script de gestion des utilisateurs. 
+
