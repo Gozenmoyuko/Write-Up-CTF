@@ -644,4 +644,7 @@ Maintenant, terminons avec le script de gestion des utilisateurs.
 
 Pour le script users je vais faire 3 fonctions, une qui se nommera index qui servira à ajouter un utilisateur et de vérifier s'il existe déjà via un try et un except. 
 
-Une fonction qui se nomme edit comme sont nom l'indique on modifie les données d'un utilisateur via notre class User qui se situe dans models/supervision.py
+Une fonction qui se nomme edit comme sont nom l'indique on modifie les données d'un utilisateur via notre class User qui se situe dans models/supervision.py et une fonction delete qui va permettre de supprimer un utilisateur.
+
+Pour la facilité de gestion je ferais un menu déroulant dans lequel je vais récupérer les données via User.query.all() et Role.query.all() pour récupérer tout les utilisateurs possibles et leurs rôles pour afficher dans le menu déroulant. Cela permettra facilement de trouver l'utilisateur qu'on souhaite modifier les informations ou supprimer. 
+
