@@ -651,5 +651,5 @@ Pour la facilité de gestion je ferais un menu déroulant dans lequel je vais r�
 
 Maintenant que tout cela est fait, nous allons passer rapidement au fichier hml qui seront nos templates pour nos pages html.
 
-Pour les pages html, j'ai décider d'appeler base.html ce qu'on pourrait voir comme index.html pour suivre au mieux le TP3 Python Flask + SQLAlchemy pour me facilité.
+Pour les pages html, j'ai décider d'appeler base.html ce qu'on pourrait voir comme index.html pour suivre au mieux le TP3 Python Flask + SQLAlchemy pour me facilité au niveau de la compréhension.
 
