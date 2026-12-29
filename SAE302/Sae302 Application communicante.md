@@ -657,4 +657,4 @@ Pour les pages html, j'ai décider d'appeler base.html ce qu'on pourrait voir co
 Après avoir fait un peu de HTML, on peu faire le CSS rapidement.
 
 
-Voici à quoi ressemble l'application en tant que administrateur
+Voici à quoi ressemble l'application en tant que administrateur.
