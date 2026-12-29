@@ -656,4 +656,5 @@ Pour les pages html, j'ai décider d'appeler base.html ce qu'on pourrait voir co
 
 Après avoir fait un peu de HTML, on peu faire le CSS rapidement.
 
-Maintenant passons à la mise en place d'un token CSRF mais aussi de l'anti XSS possible dans notre code.
+Maintenant passons à la mise en place d'un token CSRF mais aussi de l'anti XSS possible dans notre code. 
+
