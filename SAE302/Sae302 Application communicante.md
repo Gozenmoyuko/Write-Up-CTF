@@ -649,4 +649,7 @@ Une fonction qui se nomme edit comme sont nom l'indique on modifie les données 
 Pour la facilité de gestion je ferais un menu déroulant dans lequel je vais récupérer les données via User.query.all() et Role.query.all() pour récupérer tout les utilisateurs possibles et leurs rôles pour afficher dans le menu déroulant. Cela permettra facilement de trouver l'utilisateur qu'on souhaite modifier les informations ou supprimer. 
 
 
-Maintenant que tout cela est fait, nous allons passer rapidement au fichier hml qui seront nos templates pour nos pages htm
+Maintenant que tout cela est fait, nous allons passer rapidement au fichier hml qui seront nos templates pour nos pages html.
+
+Pour les pages html, j'ai décider d'appeler base.html ce qu'on pourrait voir comme index.html pour suivre au mieux le TP3 Python Flask + SQLAlchemy pour me facilité.
+
