@@ -653,5 +653,3 @@ Maintenant que tout cela est fait, nous allons passer rapidement au fichier hml 
 
 Pour les pages html, j'ai décider d'appeler base.html ce qu'on pourrait voir comme index.html pour suivre au mieux le TP3 Python Flask + SQLAlchemy pour me facilité au niveau de la compréhension.
 
-
-
