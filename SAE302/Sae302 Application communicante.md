@@ -671,7 +671,7 @@ Pour le cookie SAMESITE avec un paramètre de LAX interdit au naviagateur d'envo
 
 Après avoir fait cela, nous allons  modifier un peu notre fichier droits.py pour y incorporé deux fonction, generate_csrf() qui va permettre de générer un token anti csrf et une fonction verifier_csrf() qui va  permettre de vérifier le token anti csrf de l'utilisateur.
 
-Pour cela, on va devoir rajouter dans les imports request mais aussi abort qui va permettre de renvoyer un code de page HTML comme 403. Et nous devront  
+Pour cela, on va devoir rajouter dans les imports request mais aussi abort qui va permettre de renvoyer un code de page HTML comme 403. Et nous devront csrf_token= generer_csrf() dans le render_template et ajouter un champs caché avec `<input type="hidden" name=csrf_token >` Dans le formulaire POST
 
 
 Lorsqu'on aura fait cela, il faudra rajouter dans  chacun des fichiers, lorsqu'une request POST est effectué l'appel de verifier_csrf() pour vérifier l'authenticité de l'action.
