@@ -665,4 +665,7 @@ SESSION_COOKIE_HTTPONLY = True
 SESSION_COOKIE_SAMESITE = 'Lax'
 ```
 
-On le rajoute dans  le config.py, cela permet de dire qu'on souhaite protéger les cookies de nos utilisateurs pour que celle-ci ne puisse pas être victime de cookie hijacking, autrement dis, depuis du javascript les cookies ne seront pas renvoyer, personne ne peux accéder au DOM
+On le rajoute dans  le config.py, cela permet de dire qu'on souhaite protéger les cookies de nos utilisateurs pour que celle-ci ne puisse pas être victime de cookie hijacking, autrement dis, depuis du javascript les cookies ne seront pas renvoyer, personne ne peux accéder au DOM. 
+
+Pour le cookie SAMESITE avec un paramètre de LAX interdit au naviagateur d'envoyer les cookies de session à une source  externe tel que les webhooks etc... 
+
