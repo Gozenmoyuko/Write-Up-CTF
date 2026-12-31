@@ -678,4 +678,9 @@ Lorsqu'on aura fait cela, il faudra rajouter dans  chacun des fichiers, lorsqu'u
 
 Pour la sécurisation, je me suis basé sur deux sources de la même organisation qui est l'Owasp. 
 
-Pour le management de session, car oui j 'ai oublier de le dire, mais via la librairie python secrets nous allons créer un jeton, l'Owasp conseil 16 caractère hexadécimaux et 32 si on veut avoir une grande entropie
+Pour le management de session, car oui j 'ai oublier de le dire, mais via la librairie python secrets nous allons créer un jeton, l'Owasp conseil 16 caractère hexadécimaux et 32 si on veut avoir une grande entropie. 
+
+https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
+
+https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html
+
