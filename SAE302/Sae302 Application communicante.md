@@ -658,3 +658,11 @@ Après avoir fait un peu de HTML, on peu faire le CSS rapidement.
 
 Maintenant passons à la mise en place d'un token CSRF mais aussi de l'anti XSS possible dans notre code. 
 
+Pour cela, on va rajouter deux lignes qui sont : 
+
+```python
+SESSION_COOKIE_HTTPONLY = True 
+SESSION_COOKIE_SAMESITE = 'Lax'
+```
+
+On le rajoute dans  le config.py, cela permet de dire qu'on souhaite protéger les cookies de nos utilisateurs pour que celle-ci ne puisse pas être victime de cookie hijacking, autrement dis, depuis du javascript les cookies ne seront pas renvoyer, personne ne peux accéder au DOM
