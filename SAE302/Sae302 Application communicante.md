@@ -665,13 +665,13 @@ SESSION_COOKIE_HTTPONLY = True
 SESSION_COOKIE_SAMESITE = 'Lax'
 ```
 
-On le rajoute dans  le config.py, cela permet de dire qu'on souhaite protéger les cookies de nos utilisateurs pour que celle-ci ne puisse pas être victime de cookie hijacking, autrement dis, depuis du javascript les cookies ne seront pas renvoyer, personne ne peux accéder au DOM. 
+On le rajoute dans  le config.py, cela permet de dire qu'on souhaite protéger les cookies de nos utilisateurs pour que celle-ci ne puisse pas être victime de cookie hijacking, autrement dis, depuis du javascript les cookies ne seront pas renvoyer, personne ne peux accéder au cookie qui se trouve dans le DOM JavaSript comme document.cookie. 
 
 Pour le cookie SAMESITE avec un paramètre de LAX interdit au naviagateur d'envoyer les cookies de session à une source  externe tel que les webhooks etc... 
 
 Après avoir fait cela, nous allons  modifier un peu notre fichier droits.py pour y incorporé deux fonction, generate_csrf() qui va permettre de générer un token anti csrf et une fonction verifier_csrf() qui va  permettre de vérifier le token anti csrf de l'utilisateur.
 
-Pour cela, on va devoir rajouter dans les imports request mais aussi abort qui va permettre de renvoyer un code de page HTML comme 403. 
+Pour cela, on va devoir rajouter dans les imports request mais aussi abort qui va permettre de renvoyer un code de page HTML comme 403. Et nous devront  
 
 
 Lorsqu'on aura fait cela, il faudra rajouter dans  chacun des fichiers, lorsqu'une request POST est effectué l'appel de verifier_csrf() pour vérifier l'authenticité de l'action.
