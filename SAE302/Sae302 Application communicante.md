@@ -674,3 +674,5 @@ Après avoir fait cela, nous allons  modifier un peu notre fichier droits.py pou
 Pour cela, on va devoir rajouter dans les imports request mais aussi abort qui va permettre de renvoyer un code de page HTML comme 403. 
 
 
+Lorsqu'on aura fait cela, il faudra rajouter dans  chacun des fichiers, lorsqu'une request POST est effectué l'appel de verifier_csrf() pour vérifier l'authenticité de l'action.
+
