@@ -13,13 +13,15 @@ Pour cette SAÉ le matériel qui m'as était emprunté est un kit Raspberry pi 3
 Le Raspeberry pi 3b+ 
 
 
-![](../Pasted%20image%2020270101164736.png)
+![](../Write%20Up/img/Pasted%20image%2020270101164736.png)
 
 
 Puis on se connectera au raspberry pi à distance, puisque je n'ai pas de lecteur microsd ni forcément de deuxième écran, je controllerais tout via ssh en faisant donc l'installation ainsi.
 
 
-![](../Pasted%20image%2020270101173404.png)
+![](../Write%20Up/img/Pasted%20image%2020270101173404.png)
 
 
-Maintenant qu'on est connecter à notre raspberry pi on va pouvoir faire notre escape game
+Maintenant qu'on est connecter à notre raspberry pi on va pouvoir faire notre escape game.
+
+
