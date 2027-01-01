@@ -11,3 +11,6 @@ Ils devront simplement l'exécuté et regarder l'état du point d'accèes (PA) s
 Pour cette SAÉ le matériel qui m'as était emprunté est un kit Raspberry pi 3b+ et une clé TP-LINK TL-WN821N.
 
 Le Raspeberry pi 3b+ 
+
+
+![](../Pasted%20image%2020270101164736.png)
