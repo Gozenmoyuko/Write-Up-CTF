@@ -7,3 +7,7 @@ Pour ce faire, j'ai coder déjà un script de déauthentification qui sera donne
 
 Ils devront simplement l'exécuté et regarder l'état du point d'accèes (PA) sur le Site Web.
 
+
+Pour cette SAÉ le matériel qui m'as était emprunté est un kit Raspberry pi 3b+ et une clé TP-LINK TL-WN821N.
+
+Le Raspeberry pi 3b+ 
