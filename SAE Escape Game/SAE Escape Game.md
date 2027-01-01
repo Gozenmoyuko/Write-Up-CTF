@@ -6,3 +6,4 @@ Les CTF simples manquent parfois de réalisme, c'est pour cela que j'ai décidé
 Pour ce faire, j'ai coder déjà un script de déauthentification qui sera donner au début de l'épreuve.
 
 Ils devront simplement l'exécuté et regarder l'état du point d'accèes (PA) sur le Site Web.
+
