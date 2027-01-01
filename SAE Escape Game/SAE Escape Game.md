@@ -20,3 +20,6 @@ Puis on se connectera au raspberry pi à distance, puisque je n'ai pas de lecteu
 
 
 ![](../Pasted%20image%2020270101173404.png)
+
+
+Maintenant qu'on est connecter à notre raspberry pi on va pouvoir faire notre  escape game
