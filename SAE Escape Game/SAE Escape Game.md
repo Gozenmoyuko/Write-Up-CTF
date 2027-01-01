@@ -24,4 +24,3 @@ Puis on se connectera au raspberry pi à distance, puisque je n'ai pas de lecteu
 
 Maintenant qu'on est connecter à notre raspberry pi on va pouvoir faire notre escape game.
 
-
